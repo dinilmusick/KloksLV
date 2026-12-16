@@ -1,39 +1,27 @@
 {
-  "name": "ultrst-armada/klokslv",
-  "description": "KloksLV reusable Laravel backend service and state library built on KrnlLV",
-  "type": "library",
-  "license": "MIT",
-  "autoload": {
-    "psr-4": {
-      "KloksLV\\": "src/"
-    }
-  },
-  "require": {
-    "php": ">=8.2",
-    "illuminate/support": "^11.0|^12.0",
-    "illuminate/http": "^11.0|^12.0",
-    "ultrst-armada/krnllv": "^0.1"
-  },
-  "repositories": [
-    {
-      "type": "vcs",
-      "url": "https://github.com/dinilmusick/GutLV"
+    "name": "ultrst-armada/klokslv",
+    "description": "ULTRST-Armada Kloks Runtime for Laravel",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "ultrst-armada/gutlv": "dev-main",
+        "ultrst-armada/krnllv": "dev-main",
+        "ultrst-armada/frnllv": "dev-main"
     },
-    {
-      "type": "vcs",
-      "url": "https://github.com/dinilmusick/KrnlLV"
-    }
-  ],
-  "extra": {
-    "branch-alias": {
-      "dev-main": "0.1.x-dev"
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
     },
-    "laravel": {
-      "providers": [
-        "KloksLV\\KloksLVServiceProvider"
-      ]
-    }
-  },
-  "minimum-stability": "dev",
-  "prefer-stable": true
+    "autoload": {
+        "psr-4": {
+            "KloksLV\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "KloksLV\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
